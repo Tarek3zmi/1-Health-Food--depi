@@ -1,0 +1,89 @@
+body {
+    background-color: #f8f8f4;
+    font-family: Arial, sans-serif;
+    background-image: url(../images/bg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.hero-title {
+    font-weight: bold;
+    color: #204030;
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+    width: 0%;
+    height: 2px;
+    background-color: orange;
+    transition: width 0.5s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+.logo-nav {
+    width: 100px;
+    margin-right: 10px;
+}
+
+
+.highlight {
+    background-color: #fde6e0;
+    border-radius: 5px;
+    padding: 0 5px;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+
+}
+
+.section-title {
+    font-weight: bold;
+    color: #204030;
+}
+
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.ready-box {
+    background-image: url(../images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+
+footer {
+    padding: 20px;
+    text-align: left;
+    background-color: transparent;
+}
+
+.rounded-img {
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+}
+
+footer .imog .social {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
